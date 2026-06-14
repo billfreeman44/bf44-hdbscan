@@ -8,8 +8,8 @@ requires = [
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "psgg-hdbscan-0844"
-version = "0.8.44"
+name = "bf44-hdbscan-0844"
+version = "1.0.0"
 description = "Unofficial pinned rebuild of hdbscan 0.8.44 with additional wheels (incl. linux-aarch64). Imports as `hdbscan`. See https://github.com/scikit-learn-contrib/hdbscan"
 readme = "README.rst"
 requires-python = ">=3.10"
