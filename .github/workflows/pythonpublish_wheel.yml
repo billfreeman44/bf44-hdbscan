@@ -1,4 +1,4 @@
-name: Publish psgg-hdbscan-0844 to PyPI
+name: Publish bf44-hdbscan-0844 to PyPI
 
 on:
   workflow_dispatch:
