@@ -1,4 +1,4 @@
-name: Upload Python Wheels
+name: Publish psgg-hdbscan-0844 to PyPI
 
 on:
   workflow_dispatch:
